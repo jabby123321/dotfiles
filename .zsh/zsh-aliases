@@ -1,6 +1,6 @@
 ## PROGRAM SUSBSTITUTIONS
 alias cat="bat"
-alias ls="eza --icons"
+alias ls="exa --icons"
 
 ## LS ALIASES
 alias l="ls"

@@ -1,5 +1,7 @@
 [[ $- != *i* ]] && return
 
+source /usr/share/zsh/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+
 # The following lines were added by compinstall
 
 zstyle ':completion:*' completer _complete _ignored _approximate
@@ -18,7 +20,11 @@ bindkey -e
 
 source ~/.zsh/zsh-aliases
 
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+source /home/joseph/.zsh/zstyle.zsh
 
 eval "$(starship init zsh)"
 
